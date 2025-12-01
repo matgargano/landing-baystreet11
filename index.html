@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>baystreet11</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  ```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bay Street Animal Hospital - Compassionate Veterinary Care in Staten Island</title>
+    <meta name="description" content="Bay Street Animal Hospital provides advanced veterinary care with a personal touch. Emergency services, surgery, boarding, and wellness care for your beloved pets.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: '#FFE8D1',
+                            secondary: '#568EA3',
+                            accent: '#68C3DF',
+                            tertiary: '#826251'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['EB Garamond', 'serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.6s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-body bg-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <div class="font-heading font-bold text-2xl text-brand-tertiary">
+                            Bay Street Animal Hospital
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="text-gray-700 hover:text-brand-secondary transition-colors font-medium">About</a>
+                        <a href="#services" class="text-gray-700 hover:text-brand-secondary transition-colors font-medium">Services</a>
+                        <a href="#team" class="text-gray-700 hover:text-brand-secondary transition-colors font-medium">Team</a>
+                        <a href="#contact" class="text-gray-700 hover:text-brand-secondary transition-colors font-medium">Contact</a>
+                        <a href="tel:(718) 448-2030" class="bg-brand-accent text-white px-4 py-2 rounded-lg hover:bg-blue-500 transition-colors font-medium">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center bg-gradient-to-br from-brand-primary via-white to-brand-primary/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in">
+                    <h1 class="font-heading text-5xl lg:text-7xl font-bold text-brand-tertiary leading-tight mb-6">
+                        Compassionate Care for Your Beloved Companions
+                    </h1>
+                    <p class="text-xl text-gray-700 mb-8 leading-relaxed">
+                        Advanced veterinary medicine meets heartfelt compassion at Staten Island's premier animal hospital. Your pet's health and happiness is our mission.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-brand-secondary text-white px-8 py-4 rounded-lg hover:bg-blue-700 transition-all font-semibold text-lg hover-lift">
+                            Book Appointment
+                        </a>
+                        <a href="tel:(718) 448-2030" class="border-2 border-brand-secondary text-brand-secondary px-8 py-4 rounded-lg hover:bg-brand-secondary hover:text-white transition-all font-semibold text-lg">
+                            Call (718) 448-2030
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <!-- Hero Image Placeholder -->
+                    <div class="bg-gradient-to-br from-brand-accent/20 to-brand-secondary/20 rounded-2xl h-96 lg:h-[500px] flex items-center justify-center glassmorphism">
+                        <div class="text-center text-brand-tertiary">
+                            <div class="text-6xl mb-4">🐕🐱</div>
+                            <p class="text-lg font-medium">Hero Image: Happy pets with caring veterinary staff</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-heading text-4xl lg:text-5xl font-bold text-brand-tertiary mb-8">
+                Where Advanced Medicine Meets Genuine Care
+            </h2>
+            <p class="text-xl text-gray-700 leading-relaxed mb-8">
+                For over two decades, Bay Street Animal Hospital has been Staten Island's trusted partner in pet health. 
+                We combine state-of-the-art medical technology with the personal attention your furry family members deserve.
+            </p>
+            <p class="text-lg text-gray-600 leading-relaxed">
+                Our commitment goes beyond treatment – we build lasting relationships with pets and their families, 
+                providing comprehensive care from puppyhood to their golden years.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gradient-to-b from-brand-primary/30 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl lg:text-5xl font-bold text-brand-tertiary mb-6">
+                    Complete Care Under One Roof
+                </h2>
+                <p class="text-xl text-gray-700">
+                    From routine wellness to emergency care, we're here for every moment of your pet's journey.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl p-6 shadow-lg hover-lift">
+                    <div class="text-4xl mb-4 text-brand-accent">🚨</div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-2">Emergency Care</h3>
+                    <p class="text-gray-600">24/7 emergency services when your pet needs immediate attention.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg hover-lift">
+                    <div class="text-4xl mb-4 text-brand-accent">⚕️</div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-2">Advanced Surgery</h3>
+                    <p class="text-gray-600">Modern surgical suites with comprehensive pre and post-op care.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg hover-lift">
+                    <div class="text-4xl mb-4 text-brand-accent">📱</div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-2">Digital Radiology</h3>
+                    <p class="text-gray-600">State-of-the-art imaging for accurate, rapid diagnosis.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg hover-lift">
+                    <div class="text-4xl mb-4 text-brand-accent">💊</div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-2">Full Pharmacy</h3>
+                    <p class="text-gray-600">Complete medication management and prescription services.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg hover-lift">
+                    <div class="text-4xl mb-4 text-brand-accent">✨</div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-2">Professional Grooming</h3>
+                    <p class="text-gray-600">Keep your pets looking and feeling their absolute best.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg hover-lift">
+                    <div class="text-4xl mb-4 text-brand-accent">🏨</div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-2">Luxury Pet Hotel</h3>
+                    <p class="text-gray-600">Premium boarding with personalized attention and comfort.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg hover-lift">
+                    <div class="text-4xl mb-4 text-brand-accent">🏠</div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-2">Safe Boarding</h3>
+                    <p class="text-gray-600">Secure, comfortable accommodations when you're away.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg hover-lift">
+                    <div class="text-4xl mb-4 text-brand-accent">💚</div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-2">Wellness Care</h3>
+                    <p class="text-gray-600">Preventive care to keep your pets healthy for years to come.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl lg:text-5xl font-bold text-brand-tertiary mb-6">
+                    Why Families Choose Bay Street
+                </h2>
+                <p class="text-xl text-gray-700">
+                    Experience the difference that genuine care and medical excellence make.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-brand-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-brand-tertiary">👨‍⚕️</span>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-3">Experienced Veterinarians</h3>
+                    <p class="text-gray-600">Board-certified doctors with decades of combined experience in veterinary medicine.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-brand-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-brand-tertiary">🔬</span>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-3">Advanced Diagnostics</h3>
+                    <p class="text-gray-600">Modern equipment and in-house lab services for rapid, accurate results.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-brand-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-brand-tertiary">🕐</span>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-3">Extended Hours</h3>
+                    <p class="text-gray-600">Convenient scheduling with early morning and evening appointments available.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-brand-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-brand-tertiary">📞</span>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-3">24/7 On-Call Support</h3>
+                    <p class="text-gray-600">Emergency guidance and after-hours care when your pet needs it most.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-brand-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-brand-tertiary">🤗</span>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-tertiary mb-3">Fear-Free Approach</h3>
+                    <p class="text-gray-600">Gentle techniques and calming environments to reduce stress for pets and owners.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-brand-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl text-brand-tertiary">
+</body>
+</html>
